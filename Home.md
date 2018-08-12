@@ -5,6 +5,8 @@ This project adds the feature to Joomla which check for upgrades, if the templat
 
 Reference: [https://summerofcode.withgoogle.com/](https://summerofcode.withgoogle.com/)
 
+Documentation: [https://docs.joomla.org/J4.x:Improved_Override_Management/](https://docs.joomla.org/J4.x:Improved_Override_Management/)
+
 # Reviewed Project Timeline
 
 ## Phase 1 
